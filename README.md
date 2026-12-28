@@ -22,5 +22,5 @@ Solved DSA &amp; competitive programming problems synced via CodeSync.
 | 2 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | LeetCode | Easy | C++ | [Code](./leetcode/0009-palindrome-number/solution.cpp) | 2026-12-28 |
 | 1 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | LeetCode | Medium | C++ | [Code](./leetcode/0007-reverse-integer/solution.cpp) | 2026-12-28 |
 
-*Updated automatically by CodeSync on 2026-12-28.*
+*Updated on 2026-12-28.*
 <!-- CODESYNC:STATS:END -->
