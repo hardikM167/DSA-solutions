@@ -6,6 +6,14 @@
 
 **Topics:** `Math` `Enumeration` `Number Theory` `Euclidean Algorithm` `Greatest Common Divisor`
 
+## Performance
+
+| Metric | Result |
+| --- | --- |
+| Runtime | 0 ms Beats 100.00% |
+| Memory | 7.85 MB Beats 42.87% |
+| Language | C++ |
+
 ## Problem Statement
 
 Given two positive integers `a` and `b`, return *the number of **common** factors of*`a`*and*`b`.
@@ -31,6 +39,10 @@ Explanation: The common factors of 25 and 30 are 1, 5.
 **Constraints:**
 
 	- `1 <= a, b <= 1000`
+
+## Notes & Approach
+
+After trying the brute force method of checking each number I also tried using the GCD method in which we calculate all the factors since a number which divides both a and b will also divide gcd of a and b.
 
 ## Solution
 
